@@ -1,5 +1,7 @@
 # Clicker
 
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/6f694a03-6940-4baf-a350-9aa67e804f9b" />
+
 Okay, basically it's not a pure clicker. Cuz here you should hold, not just click. But when you should click if you see bone (Hold LBM and press RBM). Easy right?
 
 ## Name && How i made this
