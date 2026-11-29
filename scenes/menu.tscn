@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dymkjtriwgev8" path="res://scripts/menu.gd" id="1_vjb58"]
 [ext_resource type="Texture2D" uid="uid://dsqhsgoil40uw" path="res://assets/menpau.png" id="1_yqeox"]
+[ext_resource type="FontFile" uid="uid://b5t7vgdx42dda" path="res://assets/Playpen_Sans/static/PlaypenSans-Regular.ttf" id="3_con2f"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5ysmq"]
 bg_color = Color(0, 0, 0, 0.8980392)
@@ -30,6 +31,7 @@ offset_right = 1263.0
 offset_bottom = 503.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_con2f")
 theme_override_font_sizes/font_size = 64
 theme_override_styles/normal = SubResource("StyleBoxFlat_5ysmq")
 text = "Play"
@@ -39,6 +41,7 @@ offset_left = 656.0
 offset_top = 565.0
 offset_right = 1252.0
 offset_bottom = 771.0
+theme_override_fonts/font = ExtResource("3_con2f")
 theme_override_font_sizes/font_size = 64
 theme_override_styles/normal = SubResource("StyleBoxFlat_vjb58")
 text = "Exit

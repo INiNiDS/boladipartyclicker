@@ -1,6 +1,6 @@
 extends Node2D
 
-const LABELS: Array = [""]
+const LABELS: Array = ["Hello my goooooood goood friend. I won't see you 'gain so buy what you want", "Yooo Hooo Buy And Sell, all you need", "Don't be shy...", "Keep it simple", "Salom, yaxshimisiz?", "Asalom Aleykum", "Skidka yoq, brother", "Don't ask where i get the dragons", "No refunds", "Buy dragon for x3 and get seconds as gift", "Ohh no u can lose if you don't buy dragon", "You really want wait so much?", "I have no time stranger", "Plz faster", "CoolNickname", "Thanks for buying!"]
 
 @onready var coins_label: Label = $Panel/Coins/Label
 @onready var faster_label: Label = $Panel/Faster/Label
@@ -12,10 +12,11 @@ const LABELS: Array = [""]
 @onready var more_blood_label2: Label = $Panel/MoreBlood/Label2
 @onready var new_dragon_label2: Label = $Panel/NewDragon/Label2
 
+@onready var text: Label = $Label
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass
-
+	text.set_text(LABELS.pick_random())
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
