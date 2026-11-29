@@ -67,6 +67,7 @@ text = "Press RBM"
 one_shot = true
 
 [node name="ReactionTimer" type="Timer" parent="." unique_id=1572875370]
+wait_time = 0.5
 one_shot = true
 
 [node name="Bone" type="TextureRect" parent="." unique_id=1800587666]

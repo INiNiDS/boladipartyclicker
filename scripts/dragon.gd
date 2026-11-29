@@ -44,7 +44,7 @@ func _on_texture_button_button_down() -> void:
 	attack.max_value = global.data.pressed_time
 	timer.start()
 	if randf() < 0.1:
-		spawn_timer.wait_time = randf_range(1.5,  global.data.pressed_time - 2.0)
+		spawn_timer.wait_time = randf_range(0.5,  global.data.pressed_time - 1.0)
 		spawn_timer.start()
 		
 		
@@ -63,6 +63,7 @@ func _on_timer_timeout() -> void:
 		reaction_timer.stop()
 		bone.hide()
 		label.hide()
+		global.save_data()
 	global.data.blood_1 += global.data.blood_for_one
 
 func _on_reaction_timer_timeout() -> void:

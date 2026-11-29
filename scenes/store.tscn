@@ -60,6 +60,13 @@ offset_bottom = 77.0
 texture = ExtResource("5_tmp5q")
 expand_mode = 1
 
+[node name="Label2" type="Label" parent="Panel/Coins" unique_id=2126478673]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 72.0
+offset_right = 60.0
+offset_bottom = 97.0
+
 [node name="Faster" type="Button" parent="Panel" unique_id=975027188]
 layout_mode = 0
 offset_left = 241.0
@@ -96,6 +103,13 @@ theme_override_font_sizes/font_size = 32
 text = "2"
 horizontal_alignment = 2
 vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="Panel/Faster" unique_id=141172660]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 72.0
+offset_right = 60.0
+offset_bottom = 97.0
 
 [node name="MoreBlood" type="Button" parent="Panel" unique_id=1803569237]
 layout_mode = 0
@@ -134,6 +148,13 @@ offset_bottom = 77.0
 texture = ExtResource("4_vb4ln")
 expand_mode = 1
 
+[node name="Label2" type="Label" parent="Panel/MoreBlood" unique_id=1872730648]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 72.0
+offset_right = 60.0
+offset_bottom = 97.0
+
 [node name="NewDragon" type="Button" parent="Panel" unique_id=1252869346]
 layout_mode = 0
 offset_left = 12.0
@@ -170,6 +191,13 @@ offset_right = 367.0
 offset_bottom = 73.0
 texture = ExtResource("4_vb4ln")
 expand_mode = 1
+
+[node name="Label2" type="Label" parent="Panel/NewDragon" unique_id=850885645]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 72.0
+offset_right = 60.0
+offset_bottom = 97.0
 
 [node name="Label" type="Label" parent="." unique_id=911570262]
 custom_maximum_size = Vector2(400, 300)
