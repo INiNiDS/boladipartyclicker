@@ -1,5 +1,7 @@
 extends Node2D
 
+const LABELS: Array = [""]
+
 @onready var coins_label: Label = $Panel/Coins/Label
 @onready var faster_label: Label = $Panel/Faster/Label
 @onready var more_blood_label: Label = $Panel/MoreBlood/Label

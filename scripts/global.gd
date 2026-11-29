@@ -49,7 +49,8 @@ func _on_coins_timeout() -> void:
 
 func _on_new_dragon_timeout() -> void:
 	data.dragons += 1
-	data.new_dragon_cost = roundi(data.new_dragon_cost * randf_range(1.3, 1.5))
+	if data.new_dragon_cost <= 150:
+		data.new_dragon_cost = roundi(data.new_dragon_cost * randf_range(1.0, 1.1))
 	data.new_dragon_time *= 1.2
 	save_data()
 
