@@ -18,9 +18,12 @@ What 'bout u should really care is dragons. Make sure you buy a new dragon befor
 
 This week I was really busy, so this week was hard for me. And I won’t be able to finish all the features. One of them is the Courier. It’s more expensive to buy, but you get it right away, not after some time. After all, after several upgrades, the time can increase significantly.
 
-# Installation
+## How to Play
 
-As always you can check the game at my itch.io: https://ininidsininidsinrs.itch.io/boladi-party-clicker. 
+1. Open [Boladi Party Clicker on itch.io](https://ininidsininidsinrs.itch.io/boladi-party-clicker) and launch the game.
+2. Hold the left mouse button to collect blood.
+3. When a bone appears, press the right mouse button without releasing the left one.
+4. Sell blood in the shop to buy upgrades. Order your next dragon before your current one runs out, or you'll lose!
 
 # Contact
 
